@@ -1,5 +1,1 @@
-{
-  "id": "diag-1798642689",
-  "command": "diagnostic",
-  "expires": "2026-12-30T15:08:09Z"
-}
+{"commands":[{"id":"diag-1798642798","type":"diagnostic","expiresAt":1798643398000}]}
